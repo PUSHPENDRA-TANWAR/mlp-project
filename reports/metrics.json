@@ -1,0 +1,63 @@
+{
+  "persistence": {
+    "MAE": 38.24,
+    "RMSE": 74.09,
+    "R2": 0.505
+  },
+  "climatology": {
+    "MAE": 82.24,
+    "RMSE": 112.79,
+    "R2": -0.148
+  },
+  "xgboost": {
+    "MAE": 40.35,
+    "RMSE": 62.6,
+    "R2": 0.646
+  },
+  "per_city_xgboost": {
+    "Ahmedabad": {
+      "MAE": 179.16,
+      "n": 4654
+    },
+    "Amritsar": {
+      "MAE": 32.07,
+      "n": 4673
+    },
+    "Bengaluru": {
+      "MAE": 22.98,
+      "n": 8774
+    },
+    "Chennai": {
+      "MAE": 27.96,
+      "n": 14545
+    },
+    "Delhi": {
+      "MAE": 49.23,
+      "n": 24074
+    },
+    "Gurugram": {
+      "MAE": 41.93,
+      "n": 4725
+    },
+    "Hyderabad": {
+      "MAE": 22.45,
+      "n": 22862
+    },
+    "Jaipur": {
+      "MAE": 22.44,
+      "n": 9805
+    },
+    "Lucknow": {
+      "MAE": 50.08,
+      "n": 14898
+    },
+    "Patna": {
+      "MAE": 43.37,
+      "n": 3015
+    },
+    "Visakhapatnam": {
+      "MAE": 26.62,
+      "n": 4737
+    }
+  }
+}
